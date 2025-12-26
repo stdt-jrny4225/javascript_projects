@@ -1,0 +1,40 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: #1e1e1e;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Georgia, serif;
+  color: white;
+}
+
+.container {
+  width: 300px;
+  text-align: left;
+}
+
+h1 {
+  font-size: 26px;
+  margin-bottom: 30px;
+}
+
+.joke-box {
+  font-size: 18px;
+  margin-bottom: 25px;
+  min-height: 60px;
+}
+
+button {
+  background: transparent;
+  border: 2px solid white;
+  color: white;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: white;
+  color: black;
+}

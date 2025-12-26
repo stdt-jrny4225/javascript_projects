@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Book CRUD App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h2>Book Title</h2>
+    <input type="text" id="title">
+
+    <h2>Book Author</h2>
+    <input type="text" id="author">
+
+    <h2>Published Year</h2>
+    <input type="number" id="year">
+
+    <button onclick="addBook()">Add Book</button>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Title</th>
+          <th>Author</th>
+          <th>Year</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+
+      <tbody id="bookTable"></tbody>
+    </table>
+
+  </div>
+
+  <script src="index.js"> </script>
+
+</body>
+</html>

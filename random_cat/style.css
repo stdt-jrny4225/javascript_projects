@@ -1,0 +1,39 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: #0f0f0f;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  text-align: center;
+}
+
+button {
+  background: #6be000;
+  border: none;
+  padding: 12px 24px;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-bottom: 30px;
+}
+
+button:hover {
+  background: #5bc200;
+}
+
+.cat-box {
+  max-width: 300px;
+  margin: auto;
+}
+
+#catImg {
+  width: 100%;
+  border-radius: 15px;
+  display: none;
+}
